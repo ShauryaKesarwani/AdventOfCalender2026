@@ -9,7 +9,7 @@ int mod(int a, int b);
 
 int main() {
   ifstream file("./inputday2.txt");
-  unordered_map<char, int> colour_ids = {{'r', 0}, {'o', 1}, {'y', 2},
+  unordered_map<char, int> colour_ids = {{'r', 6}, {'o', 1}, {'y', 2},
                                          {'g', 3}, {'b', 4}, {'v', 5}};
   int dist = 0;
   string s = "roygbv";
